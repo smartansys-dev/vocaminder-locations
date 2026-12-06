@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "country": "india",
+  "states": [
+    {
+      "id": "tamil-nadu",
+      "name": "Tamil Nadu",
+      "localName": "தமிழ்நாடு",
+      "language": "ta-IN"
+    }
+  ]
+}

@@ -6,7 +6,34 @@
       "id": "tamil-nadu",
       "name": "Tamil Nadu",
       "localName": "தமிழ்நாடு",
-      "language": "ta-IN"
+      "language": "ta-IN",
+      "advertisements": {
+        "enabled": true,
+        "provider": "github",
+        "environments": {
+          "debug": {
+            "owner": "smartansys-dev",
+            "repository": "vocaminder-advertisements",
+            "branch": "development/ads-testing"
+          },
+          "release": {
+            "owner": "smartansys-dev",
+            "repository": "vocaminder-advertisements",
+            "branch": "main"
+          }
+        },
+        "refreshIntervalMinutes": 1,
+        "rotationIntervalSeconds": 5,
+        "cacheExpiryHours": 24,
+        "districtAdsEnabled": true,
+        "generalAdsEnabled": true,
+        "locationPriority": [
+          "district",
+          "general"
+        ],
+        "maxDistrictAds": 25,
+        "maxGeneralAds": 25
+      }
     }
   ]
 }

@@ -32,7 +32,9 @@
           "general"
         ],
         "maxDistrictAds": 25,
-        "maxGeneralAds": 25
+        "maxGeneralAds": 25,
+        "onlineAdsEnabled": true,
+        "maxOnlineAds": 10
       }
     }
   ]

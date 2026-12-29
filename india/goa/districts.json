@@ -1,0 +1,33 @@
+{
+  "districts": [
+    {
+      "id": "kushavati",
+      "name": "Kushavati",
+      "localName": "कुशावती",
+      "lgdCode": 793,
+      "localNameLanguage": "kok-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north-goa",
+      "name": "North Goa",
+      "localName": "उत्तर गोंय",
+      "lgdCode": 551,
+      "localNameLanguage": "kok-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-goa",
+      "name": "South Goa",
+      "localName": "दक्षिण गोंय",
+      "lgdCode": 552,
+      "localNameLanguage": "kok-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "goa",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 3
+}

@@ -1,0 +1,57 @@
+{
+  "districts": [
+    {
+      "id": "gangtok",
+      "name": "Gangtok",
+      "localName": "गान्तोक",
+      "lgdCode": 225,
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gyalshing",
+      "name": "Gyalshing",
+      "localName": "गेजिङ",
+      "lgdCode": 228,
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mangan",
+      "name": "Mangan",
+      "localName": "मंगन",
+      "lgdCode": 226,
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "namchi",
+      "name": "Namchi",
+      "localName": "नाम्ची",
+      "lgdCode": 227,
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pakyong",
+      "name": "Pakyong",
+      "localName": "पाक्योङ",
+      "lgdCode": 741,
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "soreng",
+      "name": "Soreng",
+      "localName": "सोरेङ",
+      "lgdCode": 742,
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "sikkim",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 6
+}

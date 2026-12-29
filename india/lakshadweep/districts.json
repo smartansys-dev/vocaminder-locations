@@ -1,0 +1,17 @@
+{
+  "districts": [
+    {
+      "id": "lakshadweep-district",
+      "name": "Lakshadweep District",
+      "localName": "ലക്ഷദ്വീപ് ജില്ല",
+      "lgdCode": 553,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "lakshadweep",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 1
+}

@@ -1,0 +1,137 @@
+{
+  "districts": [
+    {
+      "id": "bishnupur",
+      "name": "Bishnupur",
+      "localName": "ꯕꯤꯁꯅꯨꯄꯨꯔ",
+      "lgdCode": 252,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chandel",
+      "name": "Chandel",
+      "localName": "ꯆꯟꯗꯦꯜ",
+      "lgdCode": 253,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "churachandpur",
+      "name": "Churachandpur",
+      "localName": "ꯆꯨꯔꯥꯆꯥꯟꯗꯄꯨꯔ",
+      "lgdCode": 254,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "imphal-east",
+      "name": "Imphal East",
+      "localName": "ꯏꯝꯐꯥꯜ ꯅꯣꯡꯄꯣꯛ",
+      "lgdCode": 255,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "imphal-west",
+      "name": "Imphal West",
+      "localName": "ꯏꯝꯐꯥꯜ ꯅꯣꯡꯆꯨꯞ",
+      "lgdCode": 256,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jiribam",
+      "name": "Jiribam",
+      "localName": "ꯖꯤꯔꯤꯕꯥꯝ",
+      "lgdCode": 713,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kakching",
+      "name": "Kakching",
+      "localName": "ꯀꯛꯆꯤꯡ",
+      "lgdCode": 711,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kamjong",
+      "name": "Kamjong",
+      "localName": "ꯀꯥꯝꯖꯣꯡ",
+      "lgdCode": 717,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kangpokpi",
+      "name": "Kangpokpi",
+      "localName": "ꯀꯥꯡꯄꯣꯛꯄꯤ",
+      "lgdCode": 712,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "noney",
+      "name": "Noney",
+      "localName": "ꯅꯣꯅꯦ",
+      "lgdCode": 714,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pherzawl",
+      "name": "Pherzawl",
+      "localName": "ꯐꯦꯔꯖꯥꯋꯜ",
+      "lgdCode": 715,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "senapati",
+      "name": "Senapati",
+      "localName": "ꯁꯦꯅꯥꯄꯇꯤ",
+      "lgdCode": 257,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tamenglong",
+      "name": "Tamenglong",
+      "localName": "ꯇꯥꯃꯦꯡꯂꯣꯡ",
+      "lgdCode": 258,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tengnoupal",
+      "name": "Tengnoupal",
+      "localName": "ꯇꯦꯡꯅꯧꯄꯥꯜ",
+      "lgdCode": 716,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "thoubal",
+      "name": "Thoubal",
+      "localName": "ꯊꯧꯕꯥꯜ",
+      "lgdCode": 259,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ukhrul",
+      "name": "Ukhrul",
+      "localName": "ꯎꯈ꯭ꯔꯨꯜ",
+      "lgdCode": 260,
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "manipur",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 16
+}

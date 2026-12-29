@@ -1,0 +1,121 @@
+{
+  "districts": [
+    {
+      "id": "alappuzha",
+      "name": "Alappuzha",
+      "localName": "ആലപ്പുഴ",
+      "lgdCode": 554,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ernakulam",
+      "name": "Ernakulam",
+      "localName": "എറണാകുളം",
+      "lgdCode": 555,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "idukki",
+      "name": "Idukki",
+      "localName": "ഇടുക്കി",
+      "lgdCode": 556,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kannur",
+      "name": "Kannur",
+      "localName": "കണ്ണൂർ",
+      "lgdCode": 557,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kasaragod",
+      "name": "Kasaragod",
+      "localName": "കാസർഗോഡ്",
+      "lgdCode": 558,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kollam",
+      "name": "Kollam",
+      "localName": "കൊല്ലം",
+      "lgdCode": 559,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kottayam",
+      "name": "Kottayam",
+      "localName": "കോട്ടയം",
+      "lgdCode": 560,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kozhikode",
+      "name": "Kozhikode",
+      "localName": "കോഴിക്കോട്",
+      "lgdCode": 561,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "malappuram",
+      "name": "Malappuram",
+      "localName": "മലപ്പുറം",
+      "lgdCode": 562,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "palakkad",
+      "name": "Palakkad",
+      "localName": "പാലക്കാട്",
+      "lgdCode": 563,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pathanamthitta",
+      "name": "Pathanamthitta",
+      "localName": "പത്തനംതിട്ട",
+      "lgdCode": 564,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "thiruvananthapuram",
+      "name": "Thiruvananthapuram",
+      "localName": "തിരുവനന്തപുരം",
+      "lgdCode": 565,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "thrissur",
+      "name": "Thrissur",
+      "localName": "തൃശ്ശൂർ",
+      "lgdCode": 566,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "wayanad",
+      "name": "Wayanad",
+      "localName": "വയനാട്",
+      "lgdCode": 567,
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "kerala",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 14
+}

@@ -1,0 +1,289 @@
+{
+  "districts": [
+    {
+      "id": "bajali",
+      "name": "Bajali",
+      "localName": "বজালী",
+      "lgdCode": 739,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "baksa",
+      "name": "Baksa",
+      "localName": "বাক্সা",
+      "lgdCode": 616,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "barpeta",
+      "name": "Barpeta",
+      "localName": "বৰপেটা",
+      "lgdCode": 280,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "biswanath",
+      "name": "Biswanath",
+      "localName": "বিশ্বনাথ",
+      "lgdCode": 705,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bongaigaon",
+      "name": "Bongaigaon",
+      "localName": "বঙাইগাঁও",
+      "lgdCode": 281,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "cachar",
+      "name": "Cachar",
+      "localName": "কাছাৰ",
+      "lgdCode": 282,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "charaideo",
+      "name": "Charaideo",
+      "localName": "চৰাইদেউ",
+      "lgdCode": 708,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chirang",
+      "name": "Chirang",
+      "localName": "চিৰাং",
+      "lgdCode": 612,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "darrang",
+      "name": "Darrang",
+      "localName": "দৰং",
+      "lgdCode": 283,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dhemaji",
+      "name": "Dhemaji",
+      "localName": "ধেমাজি",
+      "lgdCode": 284,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dhubri",
+      "name": "Dhubri",
+      "localName": "ধুবুৰী",
+      "lgdCode": 285,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dibrugarh",
+      "name": "Dibrugarh",
+      "localName": "ডিব্ৰুগড়",
+      "lgdCode": 286,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dima-hasao",
+      "name": "Dima Hasao",
+      "localName": "ডিমা হাছাও",
+      "lgdCode": 299,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "goalpara",
+      "name": "Goalpara",
+      "localName": "গোৱালপাৰা",
+      "lgdCode": 287,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "golaghat",
+      "name": "Golaghat",
+      "localName": "গোলাঘাট",
+      "lgdCode": 288,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hailakandi",
+      "name": "Hailakandi",
+      "localName": "হাইলাকান্দি",
+      "lgdCode": 289,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hojai",
+      "name": "Hojai",
+      "localName": "হোজাই",
+      "lgdCode": 709,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jorhat",
+      "name": "Jorhat",
+      "localName": "যোৰহাট",
+      "lgdCode": 290,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kamrup",
+      "name": "Kamrup",
+      "localName": "কামৰূপ",
+      "lgdCode": 291,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kamrup-metro",
+      "name": "Kamrup Metro",
+      "localName": "কামৰূপ মহানগৰ",
+      "lgdCode": 618,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "karbi-anglong",
+      "name": "Karbi Anglong",
+      "localName": "কাৰ্বি আংলং",
+      "lgdCode": 292,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kokrajhar",
+      "name": "Kokrajhar",
+      "localName": "কোকৰাঝাৰ",
+      "lgdCode": 294,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "lakhimpur",
+      "name": "Lakhimpur",
+      "localName": "লখিমপুৰ",
+      "lgdCode": 295,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "majuli",
+      "name": "Majuli",
+      "localName": "মাজুলী",
+      "lgdCode": 706,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "marigaon",
+      "name": "Marigaon",
+      "localName": "মৰিগাঁও",
+      "lgdCode": 296,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nagaon",
+      "name": "Nagaon",
+      "localName": "নগাঁও",
+      "lgdCode": 297,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nalbari",
+      "name": "Nalbari",
+      "localName": "নলবাৰী",
+      "lgdCode": 298,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sivasagar",
+      "name": "Sivasagar",
+      "localName": "শিৱসাগৰ",
+      "lgdCode": 300,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sonitpur",
+      "name": "Sonitpur",
+      "localName": "শোণিতপুৰ",
+      "lgdCode": 301,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-salmara-mancachar",
+      "name": "South Salmara Mancachar",
+      "localName": "দক্ষিণ শালমাৰা মানকাচৰ",
+      "lgdCode": 707,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sribhumi",
+      "name": "Sribhumi",
+      "localName": "শ্ৰীভূমি",
+      "lgdCode": 293,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tamulpur",
+      "name": "Tamulpur",
+      "localName": "তামুলপুৰ",
+      "lgdCode": 756,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tinsukia",
+      "name": "Tinsukia",
+      "localName": "তিনিচুকীয়া",
+      "lgdCode": 302,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "udalguri",
+      "name": "Udalguri",
+      "localName": "ওদালগুৰি",
+      "lgdCode": 617,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "west-karbi-anglong",
+      "name": "West Karbi Anglong",
+      "localName": "পশ্চিম কাৰ্বি আংলং",
+      "lgdCode": 710,
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "assam",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 35
+}

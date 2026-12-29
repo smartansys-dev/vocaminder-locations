@@ -1,0 +1,193 @@
+{
+  "districts": [
+    {
+      "id": "alipurduar",
+      "name": "Alipurduar",
+      "localName": "আলিপুরদুয়ার",
+      "lgdCode": 664,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bankura",
+      "name": "Bankura",
+      "localName": "বাঁকুড়া",
+      "lgdCode": 305,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "birbhum",
+      "name": "Birbhum",
+      "localName": "বীরভূম",
+      "lgdCode": 307,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "cooch-behar",
+      "name": "Cooch Behar",
+      "localName": "কোচবিহার",
+      "lgdCode": 308,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dakshin-dinajpur",
+      "name": "Dakshin Dinajpur",
+      "localName": "দক্ষিণ দিনাজপুর",
+      "lgdCode": 310,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "darjeeling",
+      "name": "Darjeeling",
+      "localName": "দার্জিলিং",
+      "lgdCode": 309,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hooghly",
+      "name": "Hooghly",
+      "localName": "হুগলি",
+      "lgdCode": 312,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "howrah",
+      "name": "Howrah",
+      "localName": "হাওড়া",
+      "lgdCode": 313,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jalpaiguri",
+      "name": "Jalpaiguri",
+      "localName": "জলপাইগুড়ি",
+      "lgdCode": 314,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jhargram",
+      "name": "Jhargram",
+      "localName": "ঝাড়গ্রাম",
+      "lgdCode": 703,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kalimpong",
+      "name": "Kalimpong",
+      "localName": "কালিম্পং",
+      "lgdCode": 702,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "localName": "কলকাতা",
+      "lgdCode": 315,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "malda",
+      "name": "Malda",
+      "localName": "মালদা",
+      "lgdCode": 316,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "murshidabad",
+      "name": "Murshidabad",
+      "localName": "মুর্শিদাবাদ",
+      "lgdCode": 319,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "localName": "নদিয়া",
+      "lgdCode": 320,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north-24-parganas",
+      "name": "North 24 Parganas",
+      "localName": "উত্তর ২৪ পরগনা",
+      "lgdCode": 303,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "paschim-bardhaman",
+      "name": "Paschim Bardhaman",
+      "localName": "পশ্চিম বর্ধমান",
+      "lgdCode": 704,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "paschim-medinipur",
+      "name": "Paschim Medinipur",
+      "localName": "পশ্চিম মেদিনীপুর",
+      "lgdCode": 318,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "purba-bardhaman",
+      "name": "Purba Bardhaman",
+      "localName": "পূর্ব বর্ধমান",
+      "lgdCode": 306,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "purba-medinipur",
+      "name": "Purba Medinipur",
+      "localName": "পূর্ব মেদিনীপুর",
+      "lgdCode": 317,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "purulia",
+      "name": "Purulia",
+      "localName": "পুরুলিয়া",
+      "lgdCode": 321,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-24-parganas",
+      "name": "South 24 Parganas",
+      "localName": "দক্ষিণ ২৪ পরগনা",
+      "lgdCode": 304,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "uttar-dinajpur",
+      "name": "Uttar Dinajpur",
+      "localName": "উত্তর দিনাজপুর",
+      "lgdCode": 311,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "west-bengal",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 23
+}

@@ -1,0 +1,17 @@
+{
+  "districts": [
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "localName": "ਚੰਡੀਗੜ੍ਹ",
+      "lgdCode": 44,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "chandigarh",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 1
+}

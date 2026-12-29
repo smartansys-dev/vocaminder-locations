@@ -1,0 +1,273 @@
+{
+  "districts": [
+    {
+      "id": "adilabad",
+      "name": "Adilabad",
+      "localName": "ఆదిలాబాద్",
+      "lgdCode": 501,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhadradri-kothagudem",
+      "name": "Bhadradri Kothagudem",
+      "localName": "భద్రాద్రి కొత్తగూడెం",
+      "lgdCode": 690,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hanumakonda",
+      "name": "Hanumakonda",
+      "localName": "హనుమకొండ",
+      "lgdCode": 686,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "localName": "హైదరాబాద్",
+      "lgdCode": 507,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jagitial",
+      "name": "Jagitial",
+      "localName": "జగిత్యాల",
+      "lgdCode": 681,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jangoan",
+      "name": "Jangoan",
+      "localName": "జనగామ",
+      "lgdCode": 689,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jayashankar-bhupalapally",
+      "name": "Jayashankar Bhupalapally",
+      "localName": "జయశంకర్ భూపాలపల్లి",
+      "lgdCode": 687,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jogulamba-gadwal",
+      "name": "Jogulamba Gadwal",
+      "localName": "జోగులాంబ గద్వాల",
+      "lgdCode": 695,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kamareddy",
+      "name": "Kamareddy",
+      "localName": "కామారెడ్డి",
+      "lgdCode": 685,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "karimnagar",
+      "name": "Karimnagar",
+      "localName": "కరీంనగర్",
+      "lgdCode": 508,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "khammam",
+      "name": "Khammam",
+      "localName": "ఖమ్మం",
+      "lgdCode": 509,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kumuram-bheem-asifabad",
+      "name": "Kumuram Bheem Asifabad",
+      "localName": "కుమురం భీం ఆసిఫాబాద్",
+      "lgdCode": 699,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mahabubabad",
+      "name": "Mahabubabad",
+      "localName": "మహబూబాబాద్",
+      "lgdCode": 688,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mahabubnagar",
+      "name": "Mahabubnagar",
+      "localName": "మహబూబ్‌నగర్",
+      "lgdCode": 512,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mancherial",
+      "name": "Mancherial",
+      "localName": "మంచిర్యాల",
+      "lgdCode": 684,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "medak",
+      "name": "Medak",
+      "localName": "మెదక్",
+      "lgdCode": 513,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "medchal-malkajgiri",
+      "name": "Medchal Malkajgiri",
+      "localName": "మేడ్చల్ మల్కాజిగిరి",
+      "lgdCode": 700,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mulugu",
+      "name": "Mulugu",
+      "localName": "ములుగు",
+      "lgdCode": 720,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nagarkurnool",
+      "name": "Nagarkurnool",
+      "localName": "నాగర్‌కర్నూల్",
+      "lgdCode": 694,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nalgonda",
+      "name": "Nalgonda",
+      "localName": "నల్గొండ",
+      "lgdCode": 514,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "narayanpet",
+      "name": "Narayanpet",
+      "localName": "నారాయణపేట",
+      "lgdCode": 721,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nirmal",
+      "name": "Nirmal",
+      "localName": "నిర్మల్",
+      "lgdCode": 680,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nizamabad",
+      "name": "Nizamabad",
+      "localName": "నిజామాబాద్",
+      "lgdCode": 516,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "peddapalli",
+      "name": "Peddapalli",
+      "localName": "పెద్దపల్లి",
+      "lgdCode": 682,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rajanna-sircilla",
+      "name": "Rajanna Sircilla",
+      "localName": "రాజన్న సిరిసిల్ల",
+      "lgdCode": 683,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ranga-reddy",
+      "name": "Ranga Reddy",
+      "localName": "రంగారెడ్డి",
+      "lgdCode": 518,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sangareddy",
+      "name": "Sangareddy",
+      "localName": "సంగారెడ్డి",
+      "lgdCode": 691,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "siddipet",
+      "name": "Siddipet",
+      "localName": "సిద్ధిపేట",
+      "lgdCode": 692,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "suryapet",
+      "name": "Suryapet",
+      "localName": "సూర్యాపేట",
+      "lgdCode": 696,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vikarabad",
+      "name": "Vikarabad",
+      "localName": "వికారాబాద్",
+      "lgdCode": 698,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "wanaparthy",
+      "name": "Wanaparthy",
+      "localName": "వనపర్తి",
+      "lgdCode": 693,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "warangal",
+      "name": "Warangal",
+      "localName": "వరంగల్",
+      "lgdCode": 522,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "yadadri-bhuvanagiri",
+      "name": "Yadadri Bhuvanagiri",
+      "localName": "యాదాద్రి భువనగిరి",
+      "lgdCode": 697,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "telangana",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 33
+}

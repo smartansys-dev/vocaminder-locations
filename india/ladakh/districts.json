@@ -1,0 +1,73 @@
+{
+  "districts": [
+    {
+      "id": "changthang",
+      "name": "Changthang",
+      "localName": "चांगथांग",
+      "lgdCode": 798,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "drass",
+      "name": "Drass",
+      "localName": "द्रास",
+      "lgdCode": 801,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kargil",
+      "name": "Kargil",
+      "localName": "कारगिल",
+      "lgdCode": 6,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "leh-ladakh",
+      "name": "Leh Ladakh",
+      "localName": "लेह लद्दाख",
+      "lgdCode": 9,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nubra",
+      "name": "Nubra",
+      "localName": "नुब्रा",
+      "lgdCode": 799,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sankoo",
+      "name": "Sankoo",
+      "localName": "सांकू",
+      "lgdCode": 802,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sham",
+      "name": "Sham",
+      "localName": "शाम",
+      "lgdCode": 797,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "zanskar",
+      "name": "Zanskar",
+      "localName": "ज़ांस्कर",
+      "lgdCode": 800,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "ladakh",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 8
+}

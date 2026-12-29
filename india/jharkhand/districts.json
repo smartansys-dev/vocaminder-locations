@@ -1,0 +1,201 @@
+{
+  "districts": [
+    {
+      "id": "bokaro",
+      "name": "Bokaro",
+      "localName": "बोकारो",
+      "lgdCode": 322,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chatra",
+      "name": "Chatra",
+      "localName": "चतरा",
+      "lgdCode": 323,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "deoghar",
+      "name": "Deoghar",
+      "localName": "देवघर",
+      "lgdCode": 324,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dhanbad",
+      "name": "Dhanbad",
+      "localName": "धनबाद",
+      "lgdCode": 325,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dumka",
+      "name": "Dumka",
+      "localName": "दुमका",
+      "lgdCode": 326,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "east-singhbum",
+      "name": "East Singhbum",
+      "localName": "पूर्वी सिंहभूम",
+      "lgdCode": 327,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "garhwa",
+      "name": "Garhwa",
+      "localName": "गढ़वा",
+      "lgdCode": 328,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "giridih",
+      "name": "Giridih",
+      "localName": "गिरिडीह",
+      "lgdCode": 329,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "godda",
+      "name": "Godda",
+      "localName": "गोड्डा",
+      "lgdCode": 330,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gumla",
+      "name": "Gumla",
+      "localName": "गुमला",
+      "lgdCode": 331,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hazaribagh",
+      "name": "Hazaribagh",
+      "localName": "हजारीबाग",
+      "lgdCode": 332,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jamtara",
+      "name": "Jamtara",
+      "localName": "जामताड़ा",
+      "lgdCode": 333,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "khunti",
+      "name": "Khunti",
+      "localName": "खूंटी",
+      "lgdCode": 606,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "koderma",
+      "name": "Koderma",
+      "localName": "कोडरमा",
+      "lgdCode": 334,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "latehar",
+      "name": "Latehar",
+      "localName": "लातेहार",
+      "lgdCode": 335,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "lohardaga",
+      "name": "Lohardaga",
+      "localName": "लोहरदगा",
+      "lgdCode": 336,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pakur",
+      "name": "Pakur",
+      "localName": "पाकुड़",
+      "lgdCode": 337,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "palamu",
+      "name": "Palamu",
+      "localName": "पलामू",
+      "lgdCode": 338,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ramgarh",
+      "name": "Ramgarh",
+      "localName": "रामगढ़",
+      "lgdCode": 607,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ranchi",
+      "name": "Ranchi",
+      "localName": "रांची",
+      "lgdCode": 339,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sahebganj",
+      "name": "Sahebganj",
+      "localName": "साहिबगंज",
+      "lgdCode": 340,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "saraikela-kharsawan",
+      "name": "Saraikela Kharsawan",
+      "localName": "सरायकेला खरसावां",
+      "lgdCode": 341,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "simdega",
+      "name": "Simdega",
+      "localName": "सिमडेगा",
+      "lgdCode": 342,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "west-singhbhum",
+      "name": "West Singhbhum",
+      "localName": "पश्चिमी सिंहभूम",
+      "lgdCode": 343,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "jharkhand",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 24
+}

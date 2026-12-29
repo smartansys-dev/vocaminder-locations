@@ -1,0 +1,193 @@
+{
+  "districts": [
+    {
+      "id": "amritsar",
+      "name": "Amritsar",
+      "localName": "ਅੰਮ੍ਰਿਤਸਰ",
+      "lgdCode": 27,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "barnala",
+      "name": "Barnala",
+      "localName": "ਬਰਨਾਲਾ",
+      "lgdCode": 605,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bathinda",
+      "name": "Bathinda",
+      "localName": "ਬਠਿੰਡਾ",
+      "lgdCode": 28,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "faridkot",
+      "name": "Faridkot",
+      "localName": "ਫਰੀਦਕੋਟ",
+      "lgdCode": 29,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "fatehgarh-sahib",
+      "name": "Fatehgarh Sahib",
+      "localName": "ਫਤਿਹਗੜ੍ਹ ਸਾਹਿਬ",
+      "lgdCode": 30,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "fazilka",
+      "name": "Fazilka",
+      "localName": "ਫਾਜ਼ਿਲਕਾ",
+      "lgdCode": 651,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ferozepur",
+      "name": "Ferozepur",
+      "localName": "ਫਿਰੋਜ਼ਪੁਰ",
+      "lgdCode": 31,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gurdaspur",
+      "name": "Gurdaspur",
+      "localName": "ਗੁਰਦਾਸਪੁਰ",
+      "lgdCode": 32,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hoshiarpur",
+      "name": "Hoshiarpur",
+      "localName": "ਹੁਸ਼ਿਆਰਪੁਰ",
+      "lgdCode": 33,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jalandhar",
+      "name": "Jalandhar",
+      "localName": "ਜਲੰਧਰ",
+      "lgdCode": 34,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kapurthala",
+      "name": "Kapurthala",
+      "localName": "ਕਪੂਰਥਲਾ",
+      "lgdCode": 35,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ludhiana",
+      "name": "Ludhiana",
+      "localName": "ਲੁਧਿਆਣਾ",
+      "lgdCode": 36,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "malerkotla",
+      "name": "Malerkotla",
+      "localName": "ਮਲੇਰਕੋਟਲਾ",
+      "lgdCode": 737,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mansa",
+      "name": "Mansa",
+      "localName": "ਮਾਨਸਾ",
+      "lgdCode": 37,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "moga",
+      "name": "Moga",
+      "localName": "ਮੋਗਾ",
+      "lgdCode": 38,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pathankot",
+      "name": "Pathankot",
+      "localName": "ਪਠਾਨਕੋਟ",
+      "lgdCode": 662,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "patiala",
+      "name": "Patiala",
+      "localName": "ਪਟਿਆਲਾ",
+      "lgdCode": 41,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rupnagar",
+      "name": "Rupnagar",
+      "localName": "ਰੂਪਨਗਰ",
+      "lgdCode": 42,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "s-a-s-nagar",
+      "name": "S.A.S Nagar",
+      "localName": "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+      "lgdCode": 608,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sangrur",
+      "name": "Sangrur",
+      "localName": "ਸੰਗਰੂਰ",
+      "lgdCode": 43,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "shahid-bhagat-singh-nagar",
+      "name": "Shahid Bhagat Singh Nagar",
+      "localName": "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+      "lgdCode": 40,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sri-muktsar-sahib",
+      "name": "Sri Muktsar Sahib",
+      "localName": "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+      "lgdCode": 39,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tarn-taran",
+      "name": "Tarn Taran",
+      "localName": "ਤਰਨ ਤਾਰਨ",
+      "lgdCode": 609,
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "punjab",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 23
+}

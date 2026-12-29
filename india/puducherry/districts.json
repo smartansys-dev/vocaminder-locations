@@ -1,0 +1,25 @@
+{
+  "districts": [
+    {
+      "id": "karaikal",
+      "name": "Karaikal",
+      "localName": "காரைக்கால்",
+      "lgdCode": 598,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "puducherry",
+      "name": "Puducherry",
+      "localName": "புதுச்சேரி",
+      "lgdCode": 600,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "puducherry",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 2
+}

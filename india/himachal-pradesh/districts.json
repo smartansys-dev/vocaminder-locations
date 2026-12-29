@@ -1,0 +1,105 @@
+{
+  "districts": [
+    {
+      "id": "bilaspur",
+      "name": "Bilaspur",
+      "localName": "बिलासपुर",
+      "lgdCode": 15,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chamba",
+      "name": "Chamba",
+      "localName": "चंबा",
+      "lgdCode": 16,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hamirpur",
+      "name": "Hamirpur",
+      "localName": "हमीरपुर",
+      "lgdCode": 17,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kangra",
+      "name": "Kangra",
+      "localName": "कांगड़ा",
+      "lgdCode": 18,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kinnaur",
+      "name": "Kinnaur",
+      "localName": "किन्नौर",
+      "lgdCode": 19,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kullu",
+      "name": "Kullu",
+      "localName": "कुल्लू",
+      "lgdCode": 20,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "lahaul-and-spiti",
+      "name": "Lahaul And Spiti",
+      "localName": "लाहौल और स्पीति",
+      "lgdCode": 21,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mandi",
+      "name": "Mandi",
+      "localName": "मंडी",
+      "lgdCode": 22,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "shimla",
+      "name": "Shimla",
+      "localName": "शिमला",
+      "lgdCode": 23,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sirmaur",
+      "name": "Sirmaur",
+      "localName": "सिरमौर",
+      "lgdCode": 24,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "solan",
+      "name": "Solan",
+      "localName": "सोलन",
+      "lgdCode": 25,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "una",
+      "name": "Una",
+      "localName": "ऊना",
+      "lgdCode": 26,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "himachal-pradesh",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 12
+}

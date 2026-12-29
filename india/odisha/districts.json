@@ -1,0 +1,249 @@
+{
+  "districts": [
+    {
+      "id": "anugola",
+      "name": "Anugola",
+      "localName": "ଅନୁଗୋଳ",
+      "lgdCode": 344,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "balangir",
+      "name": "Balangir",
+      "localName": "ବଲାଙ୍ଗିର",
+      "lgdCode": 345,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "baleshwar",
+      "name": "Baleshwar",
+      "localName": "ବାଲେଶ୍ୱର",
+      "lgdCode": 346,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "baragada",
+      "name": "Baragada",
+      "localName": "ବରଗଡ଼",
+      "lgdCode": 347,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhadrak",
+      "name": "Bhadrak",
+      "localName": "ଭଦ୍ରକ",
+      "lgdCode": 348,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "boudh",
+      "name": "Boudh",
+      "localName": "ବୌଦ୍ଧ",
+      "lgdCode": 349,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "debagada",
+      "name": "Debagada",
+      "localName": "ଦେବଗଡ଼",
+      "lgdCode": 351,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dhenkanal",
+      "name": "Dhenkanal",
+      "localName": "ଢେଙ୍କାନାଳ",
+      "lgdCode": 352,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gajapati",
+      "name": "Gajapati",
+      "localName": "ଗଜପତି",
+      "lgdCode": 353,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ganjam",
+      "name": "Ganjam",
+      "localName": "ଗଞ୍ଜାମ",
+      "lgdCode": 354,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jagatsinghapur",
+      "name": "Jagatsinghapur",
+      "localName": "ଜଗତସିଂହପୁର",
+      "lgdCode": 355,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jajpur",
+      "name": "Jajpur",
+      "localName": "ଯାଜପୁର",
+      "lgdCode": 356,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jharsuguda",
+      "name": "Jharsuguda",
+      "localName": "ଝାରସୁଗୁଡ଼ା",
+      "lgdCode": 357,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kalahandi",
+      "name": "Kalahandi",
+      "localName": "କଳାହାଣ୍ଡି",
+      "lgdCode": 358,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kandhamala",
+      "name": "Kandhamala",
+      "localName": "କନ୍ଧମାଳ",
+      "lgdCode": 359,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kataka",
+      "name": "Kataka",
+      "localName": "କଟକ",
+      "lgdCode": 350,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kendrapada",
+      "name": "Kendrapada",
+      "localName": "କେନ୍ଦ୍ରାପଡ଼ା",
+      "lgdCode": 360,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kendujhar",
+      "name": "Kendujhar",
+      "localName": "କେନ୍ଦୁଝର",
+      "lgdCode": 361,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "khordha",
+      "name": "Khordha",
+      "localName": "ଖୋର୍ଦ୍ଧା",
+      "lgdCode": 362,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "koraput",
+      "name": "Koraput",
+      "localName": "କୋରାପୁଟ",
+      "lgdCode": 363,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "malkangiri",
+      "name": "Malkangiri",
+      "localName": "ମାଲକାନଗିରି",
+      "lgdCode": 364,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mayurbhanj",
+      "name": "Mayurbhanj",
+      "localName": "ମୟୂରଭଞ୍ଜ",
+      "lgdCode": 365,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nabarangpur",
+      "name": "Nabarangpur",
+      "localName": "ନବରଙ୍ଗପୁର",
+      "lgdCode": 366,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nayagada",
+      "name": "Nayagada",
+      "localName": "ନୟାଗଡ଼",
+      "lgdCode": 367,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nuapada",
+      "name": "Nuapada",
+      "localName": "ନୂଆପଡ଼ା",
+      "lgdCode": 368,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "puri",
+      "name": "Puri",
+      "localName": "ପୁରୀ",
+      "lgdCode": 369,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rayagada",
+      "name": "Rayagada",
+      "localName": "ରାୟଗଡ଼ା",
+      "lgdCode": 370,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sambalpur",
+      "name": "Sambalpur",
+      "localName": "ସମ୍ବଲପୁର",
+      "lgdCode": 371,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "subarnapur",
+      "name": "Subarnapur",
+      "localName": "ସୁବର୍ଣ୍ଣପୁର",
+      "lgdCode": 372,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sundaragada",
+      "name": "Sundaragada",
+      "localName": "ସୁନ୍ଦରଗଡ଼",
+      "lgdCode": 373,
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "odisha",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 30
+}

@@ -1,0 +1,113 @@
+{
+  "districts": [
+    {
+      "id": "almora",
+      "name": "Almora",
+      "localName": "अल्मोड़ा",
+      "lgdCode": 45,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bageshwar",
+      "name": "Bageshwar",
+      "localName": "बागेश्वर",
+      "lgdCode": 46,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chamoli",
+      "name": "Chamoli",
+      "localName": "चमोली",
+      "lgdCode": 47,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "champawat",
+      "name": "Champawat",
+      "localName": "चंपावत",
+      "lgdCode": 48,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dehradun",
+      "name": "Dehradun",
+      "localName": "देहरादून",
+      "lgdCode": 49,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "haridwar",
+      "name": "Haridwar",
+      "localName": "हरिद्वार",
+      "lgdCode": 50,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nainital",
+      "name": "Nainital",
+      "localName": "नैनीताल",
+      "lgdCode": 51,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pauri-garhwal",
+      "name": "Pauri Garhwal",
+      "localName": "पौड़ी गढ़वाल",
+      "lgdCode": 52,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pithoragarh",
+      "name": "Pithoragarh",
+      "localName": "पिथौरागढ़",
+      "lgdCode": 53,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rudraprayag",
+      "name": "Rudraprayag",
+      "localName": "रुद्रप्रयाग",
+      "lgdCode": 54,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tehri-garhwal",
+      "name": "Tehri Garhwal",
+      "localName": "टिहरी गढ़वाल",
+      "lgdCode": 55,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "udham-singh-nagar",
+      "name": "Udham Singh Nagar",
+      "localName": "ऊधम सिंह नगर",
+      "lgdCode": 56,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "uttarkashi",
+      "name": "Uttarkashi",
+      "localName": "उत्तरकाशी",
+      "lgdCode": 57,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "uttarakhand",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 13
+}

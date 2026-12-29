@@ -1,0 +1,73 @@
+{
+  "districts": [
+    {
+      "id": "dhalai",
+      "name": "Dhalai",
+      "localName": "ধলাই",
+      "lgdCode": 269,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gomati",
+      "name": "Gomati",
+      "localName": "গোমতী",
+      "lgdCode": 654,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "khowai",
+      "name": "Khowai",
+      "localName": "খোয়াই",
+      "lgdCode": 652,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north-tripura",
+      "name": "North Tripura",
+      "localName": "উত্তর ত্রিপুরা",
+      "lgdCode": 270,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sepahijala",
+      "name": "Sepahijala",
+      "localName": "সিপাহিজলা",
+      "lgdCode": 653,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-tripura",
+      "name": "South Tripura",
+      "localName": "দক্ষিণ ত্রিপুরা",
+      "lgdCode": 271,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "unakoti",
+      "name": "Unakoti",
+      "localName": "ঊনকোটি",
+      "lgdCode": 655,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "west-tripura",
+      "name": "West Tripura",
+      "localName": "পশ্চিম ত্রিপুরা",
+      "lgdCode": 272,
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "tripura",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 8
+}

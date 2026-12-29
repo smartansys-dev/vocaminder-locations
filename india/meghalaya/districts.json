@@ -1,0 +1,105 @@
+{
+  "districts": [
+    {
+      "id": "east-garo-hills",
+      "name": "East Garo Hills",
+      "localName": "East Garo Hills",
+      "lgdCode": 273,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "east-jaintia-hills",
+      "name": "East Jaintia Hills",
+      "localName": "East Jaintia Hills",
+      "lgdCode": 657,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "east-khasi-hills",
+      "name": "East Khasi Hills",
+      "localName": "East Khasi Hills",
+      "lgdCode": 274,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "eastern-west-khasi-hills",
+      "name": "Eastern West Khasi Hills",
+      "localName": "Eastern West Khasi Hills",
+      "lgdCode": 740,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "north-garo-hills",
+      "name": "North Garo Hills",
+      "localName": "North Garo Hills",
+      "lgdCode": 656,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "ri-bhoi",
+      "name": "Ri Bhoi",
+      "localName": "Ri Bhoi",
+      "lgdCode": 276,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "south-garo-hills",
+      "name": "South Garo Hills",
+      "localName": "South Garo Hills",
+      "lgdCode": 277,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "south-west-garo-hills",
+      "name": "South West Garo Hills",
+      "localName": "South West Garo Hills",
+      "lgdCode": 663,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "south-west-khasi-hills",
+      "name": "South West Khasi Hills",
+      "localName": "South West Khasi Hills",
+      "lgdCode": 658,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "west-garo-hills",
+      "name": "West Garo Hills",
+      "localName": "West Garo Hills",
+      "lgdCode": 278,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "west-jaintia-hills",
+      "name": "West Jaintia Hills",
+      "localName": "West Jaintia Hills",
+      "lgdCode": 275,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "west-khasi-hills",
+      "name": "West Khasi Hills",
+      "localName": "West Khasi Hills",
+      "lgdCode": 279,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "meghalaya",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 12
+}

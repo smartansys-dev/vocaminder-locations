@@ -1,0 +1,233 @@
+{
+  "districts": [
+    {
+      "id": "alluri-sitharama-raju",
+      "name": "Alluri Sitharama Raju",
+      "localName": "అల్లూరి సీతారామరాజు",
+      "lgdCode": 745,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "anakapalli",
+      "name": "Anakapalli",
+      "localName": "అనకాపల్లి",
+      "lgdCode": 744,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ananthapuramu",
+      "name": "Ananthapuramu",
+      "localName": "అనంతపురము",
+      "lgdCode": 502,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "annamayya",
+      "name": "Annamayya",
+      "localName": "అన్నమయ్య",
+      "lgdCode": 753,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bapatla",
+      "name": "Bapatla",
+      "localName": "బాపట్ల",
+      "lgdCode": 750,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chittoor",
+      "name": "Chittoor",
+      "localName": "చిత్తూరు",
+      "lgdCode": 503,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dr-b-r-ambedkar-konaseema",
+      "name": "Dr. B.R. Ambedkar Konaseema",
+      "localName": "డా. బి.ఆర్. అంబేద్కర్ కోనసీమ",
+      "lgdCode": 747,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "east-godavari",
+      "name": "East Godavari",
+      "localName": "తూర్పు గోదావరి",
+      "lgdCode": 505,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "eluru",
+      "name": "Eluru",
+      "localName": "ఏలూరు",
+      "lgdCode": 748,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "guntur",
+      "name": "Guntur",
+      "localName": "గుంటూరు",
+      "lgdCode": 506,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kakinada",
+      "name": "Kakinada",
+      "localName": "కాకినాడ",
+      "lgdCode": 746,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "krishna",
+      "name": "Krishna",
+      "localName": "కృష్ణా",
+      "lgdCode": 510,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kurnool",
+      "name": "Kurnool",
+      "localName": "కర్నూలు",
+      "lgdCode": 511,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "markapuram",
+      "name": "Markapuram",
+      "localName": "మార్కాపురం",
+      "lgdCode": 790,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nandyal",
+      "name": "Nandyal",
+      "localName": "నంద్యాల",
+      "lgdCode": 755,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ntr",
+      "name": "Ntr",
+      "localName": "ఎన్టీఆర్",
+      "lgdCode": 749,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "palnadu",
+      "name": "Palnadu",
+      "localName": "పల్నాడు",
+      "lgdCode": 751,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "parvathipuram-manyam",
+      "name": "Parvathipuram Manyam",
+      "localName": "పార్వతీపురం మన్యం",
+      "lgdCode": 743,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "polavaram",
+      "name": "Polavaram",
+      "localName": "పోలవరం",
+      "lgdCode": 791,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "prakasam",
+      "name": "Prakasam",
+      "localName": "ప్రకాశం",
+      "lgdCode": 517,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sri-potti-sriramulu-nellore",
+      "name": "Sri Potti Sriramulu Nellore",
+      "localName": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు",
+      "lgdCode": 515,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sri-sathya-sai",
+      "name": "Sri Sathya Sai",
+      "localName": "శ్రీ సత్యసాయి",
+      "lgdCode": 754,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "srikakulam",
+      "name": "Srikakulam",
+      "localName": "శ్రీకాకుళం",
+      "lgdCode": 519,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tirupati",
+      "name": "Tirupati",
+      "localName": "తిరుపతి",
+      "lgdCode": 752,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "visakhapatnam",
+      "name": "Visakhapatnam",
+      "localName": "విశాఖపట్నం",
+      "lgdCode": 520,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vizianagaram",
+      "name": "Vizianagaram",
+      "localName": "విజయనగరం",
+      "lgdCode": 521,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "west-godavari",
+      "name": "West Godavari",
+      "localName": "పశ్చిమ గోదావరి",
+      "lgdCode": 523,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "y-s-r-kadapa",
+      "name": "Y.S.R. Kadapa",
+      "localName": "వైఎస్సార్ కడప",
+      "lgdCode": 504,
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "andhra-pradesh",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 28
+}

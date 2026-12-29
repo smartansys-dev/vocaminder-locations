@@ -1,0 +1,313 @@
+{
+  "districts": [
+    {
+      "id": "araria",
+      "name": "Araria",
+      "localName": "अररिया",
+      "lgdCode": 188,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "arwal",
+      "name": "Arwal",
+      "localName": "अरवल",
+      "lgdCode": 611,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "aurangabad",
+      "name": "Aurangabad",
+      "localName": "औरंगाबाद",
+      "lgdCode": 189,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "banka",
+      "name": "Banka",
+      "localName": "बांका",
+      "lgdCode": 190,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "begusarai",
+      "name": "Begusarai",
+      "localName": "बेगूसराय",
+      "lgdCode": 191,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhagalpur",
+      "name": "Bhagalpur",
+      "localName": "भागलपुर",
+      "lgdCode": 192,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhojpur",
+      "name": "Bhojpur",
+      "localName": "भोजपुर",
+      "lgdCode": 193,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "buxar",
+      "name": "Buxar",
+      "localName": "बक्सर",
+      "lgdCode": 194,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "darbhanga",
+      "name": "Darbhanga",
+      "localName": "दरभंगा",
+      "lgdCode": 195,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gaya",
+      "name": "Gaya",
+      "localName": "गया",
+      "lgdCode": 196,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gopalganj",
+      "name": "Gopalganj",
+      "localName": "गोपालगंज",
+      "lgdCode": 197,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jamui",
+      "name": "Jamui",
+      "localName": "जमुई",
+      "lgdCode": 198,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jehanabad",
+      "name": "Jehanabad",
+      "localName": "जहानाबाद",
+      "lgdCode": 199,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kaimur-bhabua",
+      "name": "Kaimur (Bhabua)",
+      "localName": "कैमूर (भभुआ)",
+      "lgdCode": 200,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "katihar",
+      "name": "Katihar",
+      "localName": "कटिहार",
+      "lgdCode": 201,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "khagaria",
+      "name": "Khagaria",
+      "localName": "खगड़िया",
+      "lgdCode": 202,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kishanganj",
+      "name": "Kishanganj",
+      "localName": "किशनगंज",
+      "lgdCode": 203,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "lakhisarai",
+      "name": "Lakhisarai",
+      "localName": "लखीसराय",
+      "lgdCode": 204,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "madhepura",
+      "name": "Madhepura",
+      "localName": "मधेपुरा",
+      "lgdCode": 205,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "madhubani",
+      "name": "Madhubani",
+      "localName": "मधुबनी",
+      "lgdCode": 206,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "munger",
+      "name": "Munger",
+      "localName": "मुंगेर",
+      "lgdCode": 207,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "muzaffarpur",
+      "name": "Muzaffarpur",
+      "localName": "मुजफ्फरपुर",
+      "lgdCode": 208,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nalanda",
+      "name": "Nalanda",
+      "localName": "नालंदा",
+      "lgdCode": 209,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nawada",
+      "name": "Nawada",
+      "localName": "नवादा",
+      "lgdCode": 210,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pashchim-champaran",
+      "name": "Pashchim Champaran",
+      "localName": "पश्चिम चंपारण",
+      "lgdCode": 211,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "patna",
+      "name": "Patna",
+      "localName": "पटना",
+      "lgdCode": 212,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "purbi-champaran",
+      "name": "Purbi Champaran",
+      "localName": "पूर्वी चंपारण",
+      "lgdCode": 213,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "purnia",
+      "name": "Purnia",
+      "localName": "पूर्णिया",
+      "lgdCode": 214,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rohtas",
+      "name": "Rohtas",
+      "localName": "रोहतास",
+      "lgdCode": 215,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "saharsa",
+      "name": "Saharsa",
+      "localName": "सहरसा",
+      "lgdCode": 216,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "samastipur",
+      "name": "Samastipur",
+      "localName": "समस्तीपुर",
+      "lgdCode": 217,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "saran",
+      "name": "Saran",
+      "localName": "सारण",
+      "lgdCode": 218,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sheikhpura",
+      "name": "Sheikhpura",
+      "localName": "शेखपुरा",
+      "lgdCode": 219,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sheohar",
+      "name": "Sheohar",
+      "localName": "शिवहर",
+      "lgdCode": 220,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sitamarhi",
+      "name": "Sitamarhi",
+      "localName": "सीतामढ़ी",
+      "lgdCode": 221,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "siwan",
+      "name": "Siwan",
+      "localName": "सीवान",
+      "lgdCode": 222,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "supaul",
+      "name": "Supaul",
+      "localName": "सुपौल",
+      "lgdCode": 223,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vaishali",
+      "name": "Vaishali",
+      "localName": "वैशाली",
+      "lgdCode": 224,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "bihar",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 38
+}

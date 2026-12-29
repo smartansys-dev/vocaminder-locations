@@ -1,0 +1,97 @@
+{
+  "districts": [
+    {
+      "id": "aizawl",
+      "name": "Aizawl",
+      "localName": "Aizawl",
+      "lgdCode": 261,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "champhai",
+      "name": "Champhai",
+      "localName": "Champhai",
+      "lgdCode": 262,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "hnahthial",
+      "name": "Hnahthial",
+      "localName": "Hnahthial",
+      "lgdCode": 726,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "khawzawl",
+      "name": "Khawzawl",
+      "localName": "Khawzawl",
+      "lgdCode": 728,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "kolasib",
+      "name": "Kolasib",
+      "localName": "Kolasib",
+      "lgdCode": 263,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "lawngtlai",
+      "name": "Lawngtlai",
+      "localName": "Lawngtlai",
+      "lgdCode": 264,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "lunglei",
+      "name": "Lunglei",
+      "localName": "Lunglei",
+      "lgdCode": 265,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "mamit",
+      "name": "Mamit",
+      "localName": "Mamit",
+      "lgdCode": 266,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "saitual",
+      "name": "Saitual",
+      "localName": "Saitual",
+      "lgdCode": 727,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "serchhip",
+      "name": "Serchhip",
+      "localName": "Serchhip",
+      "lgdCode": 268,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "siaha",
+      "name": "Siaha",
+      "localName": "Siaha",
+      "lgdCode": 267,
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "mizoram",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 11
+}

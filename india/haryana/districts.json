@@ -1,0 +1,193 @@
+{
+  "districts": [
+    {
+      "id": "ambala",
+      "name": "Ambala",
+      "localName": "अंबाला",
+      "lgdCode": 58,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhiwani",
+      "name": "Bhiwani",
+      "localName": "भिवानी",
+      "lgdCode": 59,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "charkhi-dadri",
+      "name": "Charkhi Dadri",
+      "localName": "चरखी दादरी",
+      "lgdCode": 701,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "faridabad",
+      "name": "Faridabad",
+      "localName": "फरीदाबाद",
+      "lgdCode": 60,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "fatehabad",
+      "name": "Fatehabad",
+      "localName": "फतेहाबाद",
+      "lgdCode": 61,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gurugram",
+      "name": "Gurugram",
+      "localName": "गुरुग्राम",
+      "lgdCode": 62,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hansi",
+      "name": "Hansi",
+      "localName": "हांसी",
+      "lgdCode": 792,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hisar",
+      "name": "Hisar",
+      "localName": "हिसार",
+      "lgdCode": 63,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jhajjar",
+      "name": "Jhajjar",
+      "localName": "झज्जर",
+      "lgdCode": 64,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jind",
+      "name": "Jind",
+      "localName": "जींद",
+      "lgdCode": 65,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kaithal",
+      "name": "Kaithal",
+      "localName": "कैथल",
+      "lgdCode": 66,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "karnal",
+      "name": "Karnal",
+      "localName": "करनाल",
+      "lgdCode": 67,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kurukshetra",
+      "name": "Kurukshetra",
+      "localName": "कुरुक्षेत्र",
+      "lgdCode": 68,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mahendragarh",
+      "name": "Mahendragarh",
+      "localName": "महेंद्रगढ़",
+      "lgdCode": 69,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nuh",
+      "name": "Nuh",
+      "localName": "नूंह",
+      "lgdCode": 604,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "palwal",
+      "name": "Palwal",
+      "localName": "पलवल",
+      "lgdCode": 619,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "panchkula",
+      "name": "Panchkula",
+      "localName": "पंचकूला",
+      "lgdCode": 70,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "panipat",
+      "name": "Panipat",
+      "localName": "पानीपत",
+      "lgdCode": 71,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rewari",
+      "name": "Rewari",
+      "localName": "रेवाड़ी",
+      "lgdCode": 72,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rohtak",
+      "name": "Rohtak",
+      "localName": "रोहतक",
+      "lgdCode": 73,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sirsa",
+      "name": "Sirsa",
+      "localName": "सिरसा",
+      "lgdCode": 74,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sonipat",
+      "name": "Sonipat",
+      "localName": "सोनीपत",
+      "lgdCode": 75,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "yamunanagar",
+      "name": "Yamunanagar",
+      "localName": "यमुनानगर",
+      "lgdCode": 76,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "haryana",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 23
+}

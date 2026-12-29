@@ -1,0 +1,257 @@
+{
+  "districts": [
+    {
+      "id": "bagalkote",
+      "name": "Bagalkote",
+      "localName": "ಬಾಗಲಕೋಟೆ",
+      "lgdCode": 524,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ballari",
+      "name": "Ballari",
+      "localName": "ಬಳ್ಳಾರಿ",
+      "lgdCode": 528,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "belagavi",
+      "name": "Belagavi",
+      "localName": "ಬೆಳಗಾವಿ",
+      "lgdCode": 527,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bengaluru-rural",
+      "name": "Bengaluru Rural",
+      "localName": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+      "lgdCode": 526,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bengaluru-south",
+      "name": "Bengaluru South",
+      "localName": "ಬೆಂಗಳೂರು ದಕ್ಷಿಣ",
+      "lgdCode": 631,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bengaluru-urban",
+      "name": "Bengaluru Urban",
+      "localName": "ಬೆಂಗಳೂರು ನಗರ",
+      "lgdCode": 525,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bidar",
+      "name": "Bidar",
+      "localName": "ಬೀದರ್",
+      "lgdCode": 529,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chamarajanagar",
+      "name": "Chamarajanagar",
+      "localName": "ಚಾಮರಾಜನಗರ",
+      "lgdCode": 531,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chikkaballapura",
+      "name": "Chikkaballapura",
+      "localName": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ",
+      "lgdCode": 630,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chikkamagaluru",
+      "name": "Chikkamagaluru",
+      "localName": "ಚಿಕ್ಕಮಗಳೂರು",
+      "lgdCode": 532,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chitradurga",
+      "name": "Chitradurga",
+      "localName": "ಚಿತ್ರದುರ್ಗ",
+      "lgdCode": 533,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dakshina-kannada",
+      "name": "Dakshina Kannada",
+      "localName": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+      "lgdCode": 534,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "davanagere",
+      "name": "Davanagere",
+      "localName": "ದಾವಣಗೆರೆ",
+      "lgdCode": 535,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dharwad",
+      "name": "Dharwad",
+      "localName": "ಧಾರವಾಡ",
+      "lgdCode": 536,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gadag",
+      "name": "Gadag",
+      "localName": "ಗದಗ",
+      "lgdCode": 537,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hassan",
+      "name": "Hassan",
+      "localName": "ಹಾಸನ",
+      "lgdCode": 539,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "haveri",
+      "name": "Haveri",
+      "localName": "ಹಾವೇರಿ",
+      "lgdCode": 540,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kalaburagi",
+      "name": "Kalaburagi",
+      "localName": "ಕಲಬುರಗಿ",
+      "lgdCode": 538,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kodagu",
+      "name": "Kodagu",
+      "localName": "ಕೊಡಗು",
+      "lgdCode": 541,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kolar",
+      "name": "Kolar",
+      "localName": "ಕೋಲಾರ",
+      "lgdCode": 542,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "koppal",
+      "name": "Koppal",
+      "localName": "ಕೊಪ್ಪಳ",
+      "lgdCode": 543,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mandya",
+      "name": "Mandya",
+      "localName": "ಮಂಡ್ಯ",
+      "lgdCode": 544,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mysuru",
+      "name": "Mysuru",
+      "localName": "ಮೈಸೂರು",
+      "lgdCode": 545,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "raichur",
+      "name": "Raichur",
+      "localName": "ರಾಯಚೂರು",
+      "lgdCode": 546,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "shivamogga",
+      "name": "Shivamogga",
+      "localName": "ಶಿವಮೊಗ್ಗ",
+      "lgdCode": 547,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tumakuru",
+      "name": "Tumakuru",
+      "localName": "ತುಮಕೂರು",
+      "lgdCode": 548,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "udupi",
+      "name": "Udupi",
+      "localName": "ಉಡುಪಿ",
+      "lgdCode": 549,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "uttara-kannada",
+      "name": "Uttara Kannada",
+      "localName": "ಉತ್ತರ ಕನ್ನಡ",
+      "lgdCode": 550,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vijayanagara",
+      "name": "Vijayanagara",
+      "localName": "ವಿಜಯನಗರ",
+      "lgdCode": 738,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vijayapura",
+      "name": "Vijayapura",
+      "localName": "ವಿಜಯಪುರ",
+      "lgdCode": 530,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "yadgir",
+      "name": "Yadgir",
+      "localName": "ಯಾದಗಿರಿ",
+      "lgdCode": 635,
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "karnataka",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 31
+}

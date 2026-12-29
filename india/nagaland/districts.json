@@ -1,0 +1,145 @@
+{
+  "districts": [
+    {
+      "id": "chumoukedima",
+      "name": "Chumoukedima",
+      "localName": "Chumoukedima",
+      "lgdCode": 758,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "dimapur",
+      "name": "Dimapur",
+      "localName": "Dimapur",
+      "lgdCode": 244,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "kiphire",
+      "name": "Kiphire",
+      "localName": "Kiphire",
+      "lgdCode": 614,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "kohima",
+      "name": "Kohima",
+      "localName": "Kohima",
+      "lgdCode": 245,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "longleng",
+      "name": "Longleng",
+      "localName": "Longleng",
+      "lgdCode": 615,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "meluri",
+      "name": "Meluri",
+      "localName": "Meluri",
+      "lgdCode": 788,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "mokokchung",
+      "name": "Mokokchung",
+      "localName": "Mokokchung",
+      "lgdCode": 246,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "mon",
+      "name": "Mon",
+      "localName": "Mon",
+      "lgdCode": 247,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "niuland",
+      "name": "Niuland",
+      "localName": "Niuland",
+      "lgdCode": 764,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "noklak",
+      "name": "Noklak",
+      "localName": "Noklak",
+      "lgdCode": 736,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "peren",
+      "name": "Peren",
+      "localName": "Peren",
+      "lgdCode": 613,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "phek",
+      "name": "Phek",
+      "localName": "Phek",
+      "lgdCode": 248,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "shamator",
+      "name": "Shamator",
+      "localName": "Shamator",
+      "lgdCode": 765,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "tseminyu",
+      "name": "Tseminyu",
+      "localName": "Tseminyu",
+      "lgdCode": 757,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "tuensang",
+      "name": "Tuensang",
+      "localName": "Tuensang",
+      "lgdCode": 249,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "wokha",
+      "name": "Wokha",
+      "localName": "Wokha",
+      "lgdCode": 250,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "zunheboto",
+      "name": "Zunheboto",
+      "localName": "Zunheboto",
+      "lgdCode": 251,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "nagaland",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 17
+}

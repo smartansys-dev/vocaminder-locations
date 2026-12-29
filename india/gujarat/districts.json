@@ -1,0 +1,281 @@
+{
+  "districts": [
+    {
+      "id": "ahmedabad",
+      "name": "Ahmedabad",
+      "localName": "અમદાવાદ",
+      "lgdCode": 438,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "amreli",
+      "name": "Amreli",
+      "localName": "અમરેલી",
+      "lgdCode": 439,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "anand",
+      "name": "Anand",
+      "localName": "આણંદ",
+      "lgdCode": 440,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "arvalli",
+      "name": "Arvalli",
+      "localName": "અરવલ્લી",
+      "lgdCode": 672,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "banas-kantha",
+      "name": "Banas Kantha",
+      "localName": "બનાસકાંઠા",
+      "lgdCode": 441,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bharuch",
+      "name": "Bharuch",
+      "localName": "ભરૂચ",
+      "lgdCode": 442,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhavnagar",
+      "name": "Bhavnagar",
+      "localName": "ભાવનગર",
+      "lgdCode": 443,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "botad",
+      "name": "Botad",
+      "localName": "બોટાદ",
+      "lgdCode": 676,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chhotaudepur",
+      "name": "Chhotaudepur",
+      "localName": "છોટાઉદેપુર",
+      "lgdCode": 668,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dahod",
+      "name": "Dahod",
+      "localName": "દાહોદ",
+      "lgdCode": 445,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dangs",
+      "name": "Dangs",
+      "localName": "ડાંગ",
+      "lgdCode": 444,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "devbhumi-dwarka",
+      "name": "Devbhumi Dwarka",
+      "localName": "દેવભૂમિ દ્વારકા",
+      "lgdCode": 674,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gandhinagar",
+      "name": "Gandhinagar",
+      "localName": "ગાંધીનગર",
+      "lgdCode": 446,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gir-somnath",
+      "name": "Gir Somnath",
+      "localName": "ગીર સોમનાથ",
+      "lgdCode": 675,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jamnagar",
+      "name": "Jamnagar",
+      "localName": "જામનગર",
+      "lgdCode": 447,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "junagadh",
+      "name": "Junagadh",
+      "localName": "જૂનાગઢ",
+      "lgdCode": 448,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kachchh",
+      "name": "Kachchh",
+      "localName": "કચ્છ",
+      "lgdCode": 449,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kheda",
+      "name": "Kheda",
+      "localName": "ખેડા",
+      "lgdCode": 450,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mahesana",
+      "name": "Mahesana",
+      "localName": "મહેસાણા",
+      "lgdCode": 451,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "mahisagar",
+      "name": "Mahisagar",
+      "localName": "મહીસાગર",
+      "lgdCode": 669,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "morbi",
+      "name": "Morbi",
+      "localName": "મોરબી",
+      "lgdCode": 673,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "narmada",
+      "name": "Narmada",
+      "localName": "નર્મદા",
+      "lgdCode": 452,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "navsari",
+      "name": "Navsari",
+      "localName": "નવસારી",
+      "lgdCode": 453,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "panch-mahals",
+      "name": "Panch Mahals",
+      "localName": "પંચમહાલ",
+      "lgdCode": 454,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "patan",
+      "name": "Patan",
+      "localName": "પાટણ",
+      "lgdCode": 455,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "porbandar",
+      "name": "Porbandar",
+      "localName": "પોરબંદર",
+      "lgdCode": 456,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rajkot",
+      "name": "Rajkot",
+      "localName": "રાજકોટ",
+      "lgdCode": 457,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sabar-kantha",
+      "name": "Sabar Kantha",
+      "localName": "સાબરકાંઠા",
+      "lgdCode": 458,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "surat",
+      "name": "Surat",
+      "localName": "સુરત",
+      "lgdCode": 459,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "surendranagar",
+      "name": "Surendranagar",
+      "localName": "સુરેન્દ્રનગર",
+      "lgdCode": 460,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tapi",
+      "name": "Tapi",
+      "localName": "તાપી",
+      "lgdCode": 641,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vadodara",
+      "name": "Vadodara",
+      "localName": "વડોદરા",
+      "lgdCode": 461,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "valsad",
+      "name": "Valsad",
+      "localName": "વલસાડ",
+      "lgdCode": 462,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "vav-tharad",
+      "name": "Vav-Tharad",
+      "localName": "વાવ-થરાદ",
+      "lgdCode": 789,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "gujarat",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 34
+}

@@ -1,0 +1,225 @@
+{
+  "districts": [
+    {
+      "id": "anjaw",
+      "name": "Anjaw",
+      "localName": "Anjaw",
+      "lgdCode": 628,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "bichom",
+      "name": "Bichom",
+      "localName": "Bichom",
+      "lgdCode": 787,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "changlang",
+      "name": "Changlang",
+      "localName": "Changlang",
+      "lgdCode": 229,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "dibang-valley",
+      "name": "Dibang Valley",
+      "localName": "Dibang Valley",
+      "lgdCode": 230,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "east-kameng",
+      "name": "East Kameng",
+      "localName": "East Kameng",
+      "lgdCode": 231,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "east-siang",
+      "name": "East Siang",
+      "localName": "East Siang",
+      "lgdCode": 232,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "kamle",
+      "name": "Kamle",
+      "localName": "Kamle",
+      "lgdCode": 718,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "keyi-panyor",
+      "name": "Keyi Panyor",
+      "localName": "Keyi Panyor",
+      "lgdCode": 786,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "kra-daadi",
+      "name": "Kra Daadi",
+      "localName": "Kra Daadi",
+      "lgdCode": 677,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "kurung-kumey",
+      "name": "Kurung Kumey",
+      "localName": "Kurung Kumey",
+      "lgdCode": 233,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "leparada",
+      "name": "Leparada",
+      "localName": "Leparada",
+      "lgdCode": 724,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "lohit",
+      "name": "Lohit",
+      "localName": "Lohit",
+      "lgdCode": 234,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "longding",
+      "name": "Longding",
+      "localName": "Longding",
+      "lgdCode": 666,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "lower-dibang-valley",
+      "name": "Lower Dibang Valley",
+      "localName": "Lower Dibang Valley",
+      "lgdCode": 235,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "lower-siang",
+      "name": "Lower Siang",
+      "localName": "Lower Siang",
+      "lgdCode": 719,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "lower-subansiri",
+      "name": "Lower Subansiri",
+      "localName": "Lower Subansiri",
+      "lgdCode": 236,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "namsai",
+      "name": "Namsai",
+      "localName": "Namsai",
+      "lgdCode": 678,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "pakke-kessang",
+      "name": "Pakke Kessang",
+      "localName": "Pakke Kessang",
+      "lgdCode": 723,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "papum-pare",
+      "name": "Papum Pare",
+      "localName": "Papum Pare",
+      "lgdCode": 237,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "shi-yomi",
+      "name": "Shi Yomi",
+      "localName": "Shi Yomi",
+      "lgdCode": 725,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "siang",
+      "name": "Siang",
+      "localName": "Siang",
+      "lgdCode": 679,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "tawang",
+      "name": "Tawang",
+      "localName": "Tawang",
+      "lgdCode": 238,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "tirap",
+      "name": "Tirap",
+      "localName": "Tirap",
+      "lgdCode": 239,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "upper-siang",
+      "name": "Upper Siang",
+      "localName": "Upper Siang",
+      "lgdCode": 240,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "upper-subansiri",
+      "name": "Upper Subansiri",
+      "localName": "Upper Subansiri",
+      "lgdCode": 241,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "west-kameng",
+      "name": "West Kameng",
+      "localName": "West Kameng",
+      "lgdCode": 242,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "west-siang",
+      "name": "West Siang",
+      "localName": "West Siang",
+      "lgdCode": 243,
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "arunachal-pradesh",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 27
+}

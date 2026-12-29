@@ -1,0 +1,113 @@
+{
+  "districts": [
+    {
+      "id": "central",
+      "name": "Central",
+      "localName": "मध्य दिल्ली",
+      "lgdCode": 77,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "central-north",
+      "name": "Central North",
+      "localName": "मध्य उत्तरी दिल्ली",
+      "lgdCode": 796,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "localName": "पूर्वी दिल्ली",
+      "lgdCode": 78,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "new-delhi",
+      "name": "New Delhi",
+      "localName": "नई दिल्ली",
+      "lgdCode": 79,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north",
+      "name": "North",
+      "localName": "उत्तरी दिल्ली",
+      "lgdCode": 80,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north-east",
+      "name": "North East",
+      "localName": "उत्तर पूर्वी दिल्ली",
+      "lgdCode": 81,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north-west",
+      "name": "North West",
+      "localName": "उत्तर पश्चिमी दिल्ली",
+      "lgdCode": 82,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "old-delhi",
+      "name": "Old Delhi",
+      "localName": "पुरानी दिल्ली",
+      "lgdCode": 795,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "outer-north",
+      "name": "Outer North",
+      "localName": "बाहरी उत्तरी दिल्ली",
+      "lgdCode": 794,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "localName": "दक्षिणी दिल्ली",
+      "lgdCode": 83,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-east",
+      "name": "South East",
+      "localName": "दक्षिण पूर्वी दिल्ली",
+      "lgdCode": 670,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-west",
+      "name": "South West",
+      "localName": "दक्षिण पश्चिमी दिल्ली",
+      "lgdCode": 84,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "localName": "पश्चिमी दिल्ली",
+      "lgdCode": 85,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "delhi",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 13
+}

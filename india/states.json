@@ -3,6 +3,306 @@
   "country": "india",
   "states": [
     {
+      "id": "andaman-and-nicobar-islands",
+      "name": "Andaman and Nicobar Islands",
+      "localName": "अंडमान और निकोबार द्वीपसमूह",
+      "language": "hi-IN",
+      "lgdCode": 35,
+      "regionType": "union-territory",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "andhra-pradesh",
+      "name": "Andhra Pradesh",
+      "localName": "ఆంధ్ర ప్రదేశ్",
+      "language": "te-IN",
+      "lgdCode": 28,
+      "regionType": "state",
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "arunachal-pradesh",
+      "name": "Arunachal Pradesh",
+      "localName": "Arunachal Pradesh",
+      "language": "en-IN",
+      "lgdCode": 12,
+      "regionType": "state",
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "assam",
+      "name": "Assam",
+      "localName": "অসম",
+      "language": "as-IN",
+      "lgdCode": 18,
+      "regionType": "state",
+      "localNameLanguage": "as-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bihar",
+      "name": "Bihar",
+      "localName": "बिहार",
+      "language": "hi-IN",
+      "lgdCode": 10,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "localName": "ਚੰਡੀਗੜ੍ਹ",
+      "language": "pa-IN",
+      "lgdCode": 4,
+      "regionType": "union-territory",
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chhattisgarh",
+      "name": "Chhattisgarh",
+      "localName": "छत्तीसगढ़",
+      "language": "hi-IN",
+      "lgdCode": 22,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "localName": "દાદરા અને નગર હવેલી અને દમણ અને દીવ",
+      "language": "gu-IN",
+      "lgdCode": 38,
+      "regionType": "union-territory",
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "localName": "दिल्ली",
+      "language": "hi-IN",
+      "lgdCode": 7,
+      "regionType": "union-territory",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "localName": "गोंय",
+      "language": "kok-IN",
+      "lgdCode": 30,
+      "regionType": "state",
+      "localNameLanguage": "kok-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "gujarat",
+      "name": "Gujarat",
+      "localName": "ગુજરાત",
+      "language": "gu-IN",
+      "lgdCode": 24,
+      "regionType": "state",
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "haryana",
+      "name": "Haryana",
+      "localName": "हरियाणा",
+      "language": "hi-IN",
+      "lgdCode": 6,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "himachal-pradesh",
+      "name": "Himachal Pradesh",
+      "localName": "हिमाचल प्रदेश",
+      "language": "hi-IN",
+      "lgdCode": 2,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jammu-and-kashmir",
+      "name": "Jammu and Kashmir",
+      "localName": "جموں و کشمیر",
+      "language": "ur-IN",
+      "lgdCode": 1,
+      "regionType": "union-territory",
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jharkhand",
+      "name": "Jharkhand",
+      "localName": "झारखंड",
+      "language": "hi-IN",
+      "lgdCode": 20,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "karnataka",
+      "name": "Karnataka",
+      "localName": "ಕರ್ನಾಟಕ",
+      "language": "kn-IN",
+      "lgdCode": 29,
+      "regionType": "state",
+      "localNameLanguage": "kn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kerala",
+      "name": "Kerala",
+      "localName": "കേരളം",
+      "language": "ml-IN",
+      "lgdCode": 32,
+      "regionType": "state",
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ladakh",
+      "name": "Ladakh",
+      "localName": "लद्दाख",
+      "language": "hi-IN",
+      "lgdCode": 37,
+      "regionType": "union-territory",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "lakshadweep",
+      "name": "Lakshadweep",
+      "localName": "ലക്ഷദ്വീപ്",
+      "language": "ml-IN",
+      "lgdCode": 31,
+      "regionType": "union-territory",
+      "localNameLanguage": "ml-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "madhya-pradesh",
+      "name": "Madhya Pradesh",
+      "localName": "मध्य प्रदेश",
+      "language": "hi-IN",
+      "lgdCode": 23,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "maharashtra",
+      "name": "Maharashtra",
+      "localName": "महाराष्ट्र",
+      "language": "mr-IN",
+      "lgdCode": 27,
+      "regionType": "state",
+      "localNameLanguage": "mr-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "manipur",
+      "name": "Manipur",
+      "localName": "ꯃꯅꯤꯄꯨꯔ",
+      "language": "mni-Mtei-IN",
+      "lgdCode": 14,
+      "regionType": "state",
+      "localNameLanguage": "mni-Mtei-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "meghalaya",
+      "name": "Meghalaya",
+      "localName": "Meghalaya",
+      "language": "en-IN",
+      "lgdCode": 17,
+      "regionType": "state",
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "mizoram",
+      "name": "Mizoram",
+      "localName": "Mizoram",
+      "language": "lus-IN",
+      "lgdCode": 15,
+      "regionType": "state",
+      "localNameLanguage": "lus-IN",
+      "localNameStatus": "local-latin"
+    },
+    {
+      "id": "nagaland",
+      "name": "Nagaland",
+      "localName": "Nagaland",
+      "language": "en-IN",
+      "lgdCode": 13,
+      "regionType": "state",
+      "localNameLanguage": "en-IN",
+      "localNameStatus": "shared-english"
+    },
+    {
+      "id": "odisha",
+      "name": "Odisha",
+      "localName": "ଓଡ଼ିଶା",
+      "language": "or-IN",
+      "lgdCode": 21,
+      "regionType": "state",
+      "localNameLanguage": "or-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "puducherry",
+      "name": "Puducherry",
+      "localName": "புதுச்சேரி",
+      "language": "ta-IN",
+      "lgdCode": 34,
+      "regionType": "union-territory",
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "punjab",
+      "name": "Punjab",
+      "localName": "ਪੰਜਾਬ",
+      "language": "pa-IN",
+      "lgdCode": 3,
+      "regionType": "state",
+      "localNameLanguage": "pa-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rajasthan",
+      "name": "Rajasthan",
+      "localName": "राजस्थान",
+      "language": "hi-IN",
+      "lgdCode": 8,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sikkim",
+      "name": "Sikkim",
+      "localName": "सिक्किम",
+      "language": "ne-IN",
+      "lgdCode": 11,
+      "regionType": "state",
+      "localNameLanguage": "ne-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
       "id": "tamil-nadu",
       "name": "Tamil Nadu",
       "localName": "தமிழ்நாடு",
@@ -35,7 +335,64 @@
         "maxGeneralAds": 25,
         "onlineAdsEnabled": true,
         "maxOnlineAds": 10
-      }
+      },
+      "lgdCode": 33,
+      "regionType": "state",
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
+    },
+    {
+      "id": "telangana",
+      "name": "Telangana",
+      "localName": "తెలంగాణ",
+      "language": "te-IN",
+      "lgdCode": 36,
+      "regionType": "state",
+      "localNameLanguage": "te-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tripura",
+      "name": "Tripura",
+      "localName": "ত্রিপুরা",
+      "language": "bn-IN",
+      "lgdCode": 16,
+      "regionType": "state",
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "uttar-pradesh",
+      "name": "Uttar Pradesh",
+      "localName": "उत्तर प्रदेश",
+      "language": "hi-IN",
+      "lgdCode": 9,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "uttarakhand",
+      "name": "Uttarakhand",
+      "localName": "उत्तराखंड",
+      "language": "hi-IN",
+      "lgdCode": 5,
+      "regionType": "state",
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "west-bengal",
+      "name": "West Bengal",
+      "localName": "পশ্চিমবঙ্গ",
+      "language": "bn-IN",
+      "lgdCode": 19,
+      "regionType": "state",
+      "localNameLanguage": "bn-IN",
+      "localNameStatus": "regional-draft"
     }
-  ]
+  ],
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 36
 }

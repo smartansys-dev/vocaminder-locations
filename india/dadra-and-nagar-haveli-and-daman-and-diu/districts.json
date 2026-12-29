@@ -1,0 +1,33 @@
+{
+  "districts": [
+    {
+      "id": "dadra-and-nagar-haveli",
+      "name": "Dadra And Nagar Haveli",
+      "localName": "દાદરા અને નગર હવેલી",
+      "lgdCode": 465,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "daman",
+      "name": "Daman",
+      "localName": "દમણ",
+      "lgdCode": 463,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "diu",
+      "name": "Diu",
+      "localName": "દીવ",
+      "lgdCode": 464,
+      "localNameLanguage": "gu-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 3
+}

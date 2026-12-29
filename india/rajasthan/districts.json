@@ -1,0 +1,337 @@
+{
+  "districts": [
+    {
+      "id": "ajmer",
+      "name": "Ajmer",
+      "localName": "अजमेर",
+      "lgdCode": 86,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "alwar",
+      "name": "Alwar",
+      "localName": "अलवर",
+      "lgdCode": 87,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "balotra",
+      "name": "Balotra",
+      "localName": "बालोतरा",
+      "lgdCode": 775,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "banswara",
+      "name": "Banswara",
+      "localName": "बांसवाड़ा",
+      "lgdCode": 88,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "baran",
+      "name": "Baran",
+      "localName": "बारां",
+      "lgdCode": 89,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "barmer",
+      "name": "Barmer",
+      "localName": "बाड़मेर",
+      "lgdCode": 90,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "beawar",
+      "name": "Beawar",
+      "localName": "ब्यावर",
+      "lgdCode": 774,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bharatpur",
+      "name": "Bharatpur",
+      "localName": "भरतपुर",
+      "lgdCode": 91,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bhilwara",
+      "name": "Bhilwara",
+      "localName": "भीलवाड़ा",
+      "lgdCode": 92,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bikaner",
+      "name": "Bikaner",
+      "localName": "बीकानेर",
+      "lgdCode": 93,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bundi",
+      "name": "Bundi",
+      "localName": "बूंदी",
+      "lgdCode": 94,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "chittorgarh",
+      "name": "Chittorgarh",
+      "localName": "चित्तौड़गढ़",
+      "lgdCode": 95,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "churu",
+      "name": "Churu",
+      "localName": "चूरू",
+      "lgdCode": 96,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dausa",
+      "name": "Dausa",
+      "localName": "दौसा",
+      "lgdCode": 97,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "deeg",
+      "name": "Deeg",
+      "localName": "डीग",
+      "lgdCode": 767,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dholpur",
+      "name": "Dholpur",
+      "localName": "धौलपुर",
+      "lgdCode": 98,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "didwana-kuchaman",
+      "name": "Didwana-Kuchaman",
+      "localName": "डीडवाना-कुचामन",
+      "lgdCode": 768,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "dungarpur",
+      "name": "Dungarpur",
+      "localName": "डूंगरपुर",
+      "lgdCode": 99,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ganganagar",
+      "name": "Ganganagar",
+      "localName": "गंगानगर",
+      "lgdCode": 100,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "hanumangarh",
+      "name": "Hanumangarh",
+      "localName": "हनुमानगढ़",
+      "lgdCode": 101,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "localName": "जयपुर",
+      "lgdCode": 102,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jaisalmer",
+      "name": "Jaisalmer",
+      "localName": "जैसलमेर",
+      "lgdCode": 103,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jalore",
+      "name": "Jalore",
+      "localName": "जालौर",
+      "lgdCode": 104,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jhalawar",
+      "name": "Jhalawar",
+      "localName": "झालावाड़",
+      "lgdCode": 105,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jhunjhunu",
+      "name": "Jhunjhunu",
+      "localName": "झुंझुनूं",
+      "lgdCode": 106,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jodhpur",
+      "name": "Jodhpur",
+      "localName": "जोधपुर",
+      "lgdCode": 107,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "karauli",
+      "name": "Karauli",
+      "localName": "करौली",
+      "lgdCode": 108,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "khairthal-tijara",
+      "name": "Khairthal-Tijara",
+      "localName": "खैरथल-तिजारा",
+      "lgdCode": 770,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kota",
+      "name": "Kota",
+      "localName": "कोटा",
+      "lgdCode": 109,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kotputli-behror",
+      "name": "Kotputli-Behror",
+      "localName": "कोटपूतली-बहरोड़",
+      "lgdCode": 782,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "nagaur",
+      "name": "Nagaur",
+      "localName": "नागौर",
+      "lgdCode": 110,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pali",
+      "name": "Pali",
+      "localName": "पाली",
+      "lgdCode": 111,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "phalodi",
+      "name": "Phalodi",
+      "localName": "फलोदी",
+      "lgdCode": 772,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pratapgarh",
+      "name": "Pratapgarh",
+      "localName": "प्रतापगढ़",
+      "lgdCode": 629,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rajsamand",
+      "name": "Rajsamand",
+      "localName": "राजसमंद",
+      "lgdCode": 112,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "salumbar",
+      "name": "Salumbar",
+      "localName": "सलूम्बर",
+      "lgdCode": 777,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sawai-madhopur",
+      "name": "Sawai Madhopur",
+      "localName": "सवाई माधोपुर",
+      "lgdCode": 113,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sikar",
+      "name": "Sikar",
+      "localName": "सीकर",
+      "lgdCode": 114,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "sirohi",
+      "name": "Sirohi",
+      "localName": "सिरोही",
+      "lgdCode": 115,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "tonk",
+      "name": "Tonk",
+      "localName": "टोंक",
+      "lgdCode": 116,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "udaipur",
+      "name": "Udaipur",
+      "localName": "उदयपुर",
+      "lgdCode": 117,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "rajasthan",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 41
+}

@@ -1,0 +1,169 @@
+{
+  "districts": [
+    {
+      "id": "anantnag",
+      "name": "Anantnag",
+      "localName": "اننت ناگ",
+      "lgdCode": 1,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "bandipora",
+      "name": "Bandipora",
+      "localName": "بانڈی پورہ",
+      "lgdCode": 623,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "baramulla",
+      "name": "Baramulla",
+      "localName": "بارہمولہ",
+      "lgdCode": 3,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "budgam",
+      "name": "Budgam",
+      "localName": "بڈگام",
+      "lgdCode": 2,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "doda",
+      "name": "Doda",
+      "localName": "ڈوڈہ",
+      "lgdCode": 4,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ganderbal",
+      "name": "Ganderbal",
+      "localName": "گاندربل",
+      "lgdCode": 626,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "jammu",
+      "name": "Jammu",
+      "localName": "جموں",
+      "lgdCode": 5,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kathua",
+      "name": "Kathua",
+      "localName": "کٹھوعہ",
+      "lgdCode": 7,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kishtwar",
+      "name": "Kishtwar",
+      "localName": "کشتواڑ",
+      "lgdCode": 620,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kulgam",
+      "name": "Kulgam",
+      "localName": "کولگام",
+      "lgdCode": 622,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "kupwara",
+      "name": "Kupwara",
+      "localName": "کپواڑہ",
+      "lgdCode": 8,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "poonch",
+      "name": "Poonch",
+      "localName": "پونچھ",
+      "lgdCode": 10,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "pulwama",
+      "name": "Pulwama",
+      "localName": "پلوامہ",
+      "lgdCode": 11,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "rajouri",
+      "name": "Rajouri",
+      "localName": "راجوری",
+      "lgdCode": 12,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "ramban",
+      "name": "Ramban",
+      "localName": "رام بن",
+      "lgdCode": 621,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "reasi",
+      "name": "Reasi",
+      "localName": "ریاسی",
+      "lgdCode": 627,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "samba",
+      "name": "Samba",
+      "localName": "سانبہ",
+      "lgdCode": 624,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "shopian",
+      "name": "Shopian",
+      "localName": "شوپیاں",
+      "lgdCode": 625,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "srinagar",
+      "name": "Srinagar",
+      "localName": "سری نگر",
+      "lgdCode": 13,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "udhampur",
+      "name": "Udhampur",
+      "localName": "ادھم پور",
+      "lgdCode": 14,
+      "localNameLanguage": "ur-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "jammu-and-kashmir",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 20
+}

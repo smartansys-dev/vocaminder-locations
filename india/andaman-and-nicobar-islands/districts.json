@@ -1,0 +1,33 @@
+{
+  "districts": [
+    {
+      "id": "nicobars",
+      "name": "Nicobars",
+      "localName": "निकोबार",
+      "lgdCode": 603,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "north-and-middle-andaman",
+      "name": "North And Middle Andaman",
+      "localName": "उत्तर और मध्य अंडमान",
+      "lgdCode": 632,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    },
+    {
+      "id": "south-andamans",
+      "name": "South Andamans",
+      "localName": "दक्षिण अंडमान",
+      "lgdCode": 602,
+      "localNameLanguage": "hi-IN",
+      "localNameStatus": "regional-draft"
+    }
+  ],
+  "schemaVersion": 1,
+  "stateId": "andaman-and-nicobar-islands",
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 3
+}

@@ -5,192 +5,309 @@
     {
       "id": "ariyalur",
       "name": "Ariyalur",
-      "localName": "அரியலூர்"
+      "localName": "அரியலூர்",
+      "lgdCode": 610,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "chengalpattu",
       "name": "Chengalpattu",
-      "localName": "செங்கல்பட்டு"
+      "localName": "செங்கல்பட்டு",
+      "lgdCode": 730,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "chennai",
       "name": "Chennai",
-      "localName": "சென்னை"
+      "localName": "சென்னை",
+      "lgdCode": 568,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "coimbatore",
       "name": "Coimbatore",
-      "localName": "கோயம்புத்தூர்"
+      "localName": "கோயம்புத்தூர்",
+      "lgdCode": 569,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "cuddalore",
       "name": "Cuddalore",
-      "localName": "கடலூர்"
+      "localName": "கடலூர்",
+      "lgdCode": 570,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "dharmapuri",
       "name": "Dharmapuri",
-      "localName": "தருமபுரி"
+      "localName": "தருமபுரி",
+      "lgdCode": 571,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "dindigul",
       "name": "Dindigul",
-      "localName": "திண்டுக்கல்"
+      "localName": "திண்டுக்கல்",
+      "lgdCode": 572,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "erode",
       "name": "Erode",
-      "localName": "ஈரோடு"
+      "localName": "ஈரோடு",
+      "lgdCode": 573,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "kallakurichi",
       "name": "Kallakurichi",
-      "localName": "கள்ளக்குறிச்சி"
+      "localName": "கள்ளக்குறிச்சி",
+      "lgdCode": 729,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "kanchipuram",
       "name": "Kanchipuram",
-      "localName": "காஞ்சிபுரம்"
+      "localName": "காஞ்சிபுரம்",
+      "lgdCode": 574,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "kanyakumari",
       "name": "Kanyakumari",
-      "localName": "கன்னியாகுமரி"
+      "localName": "கன்னியாகுமரி",
+      "lgdCode": 575,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "karur",
       "name": "Karur",
-      "localName": "கரூர்"
+      "localName": "கரூர்",
+      "lgdCode": 576,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "krishnagiri",
       "name": "Krishnagiri",
-      "localName": "கிருஷ்ணகிரி"
+      "localName": "கிருஷ்ணகிரி",
+      "lgdCode": 577,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "madurai",
       "name": "Madurai",
-      "localName": "மதுரை"
+      "localName": "மதுரை",
+      "lgdCode": 578,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "mayiladuthurai",
       "name": "Mayiladuthurai",
-      "localName": "மயிலாடுதுறை"
+      "localName": "மயிலாடுதுறை",
+      "lgdCode": 735,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "nagapattinam",
       "name": "Nagapattinam",
-      "localName": "நாகப்பட்டினம்"
+      "localName": "நாகப்பட்டினம்",
+      "lgdCode": 579,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "namakkal",
       "name": "Namakkal",
-      "localName": "நாமக்கல்"
+      "localName": "நாமக்கல்",
+      "lgdCode": 580,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "nilgiris",
       "name": "Nilgiris",
-      "localName": "நீலகிரி"
+      "localName": "நீலகிரி",
+      "lgdCode": 587,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "perambalur",
       "name": "Perambalur",
-      "localName": "பெரம்பலூர்"
+      "localName": "பெரம்பலூர்",
+      "lgdCode": 581,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "pudukkottai",
       "name": "Pudukkottai",
-      "localName": "புதுக்கோட்டை"
+      "localName": "புதுக்கோட்டை",
+      "lgdCode": 582,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "ramanathapuram",
       "name": "Ramanathapuram",
-      "localName": "இராமநாதபுரம்"
+      "localName": "இராமநாதபுரம்",
+      "lgdCode": 583,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "ranipet",
       "name": "Ranipet",
-      "localName": "இராணிப்பேட்டை"
+      "localName": "இராணிப்பேட்டை",
+      "lgdCode": 731,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "salem",
       "name": "Salem",
-      "localName": "சேலம்"
+      "localName": "சேலம்",
+      "lgdCode": 584,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "sivaganga",
       "name": "Sivaganga",
-      "localName": "சிவகங்கை"
+      "localName": "சிவகங்கை",
+      "lgdCode": 585,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tenkasi",
       "name": "Tenkasi",
-      "localName": "தென்காசி"
+      "localName": "தென்காசி",
+      "lgdCode": 733,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "thanjavur",
       "name": "Thanjavur",
-      "localName": "தஞ்சாவூர்"
+      "localName": "தஞ்சாவூர்",
+      "lgdCode": 586,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "theni",
       "name": "Theni",
-      "localName": "தேனி"
+      "localName": "தேனி",
+      "lgdCode": 588,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "thoothukudi",
       "name": "Thoothukudi",
-      "localName": "தூத்துக்குடி"
+      "localName": "தூத்துக்குடி",
+      "lgdCode": 594,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tiruchirappalli",
       "name": "Tiruchirappalli",
-      "localName": "திருச்சிராப்பள்ளி"
+      "localName": "திருச்சிராப்பள்ளி",
+      "lgdCode": 591,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tirunelveli",
       "name": "Tirunelveli",
-      "localName": "திருநெல்வேலி"
+      "localName": "திருநெல்வேலி",
+      "lgdCode": 592,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tirupathur",
       "name": "Tirupathur",
-      "localName": "திருப்பத்தூர்"
+      "localName": "திருப்பத்தூர்",
+      "lgdCode": 732,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tiruppur",
       "name": "Tiruppur",
-      "localName": "திருப்பூர்"
+      "localName": "திருப்பூர்",
+      "lgdCode": 634,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tiruvallur",
       "name": "Tiruvallur",
-      "localName": "திருவள்ளூர்"
-    },
-    {
-      "id": "tiruvarur",
-      "name": "Tiruvarur",
-      "localName": "திருவாரூர்"
+      "localName": "திருவள்ளூர்",
+      "lgdCode": 589,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "tiruvannamalai",
       "name": "Tiruvannamalai",
-      "localName": "திருவண்ணாமலை"
+      "localName": "திருவண்ணாமலை",
+      "lgdCode": 593,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
+    },
+    {
+      "id": "tiruvarur",
+      "name": "Tiruvarur",
+      "localName": "திருவாரூர்",
+      "lgdCode": 590,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "vellore",
       "name": "Vellore",
-      "localName": "வேலூர்"
+      "localName": "வேலூர்",
+      "lgdCode": 595,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "viluppuram",
       "name": "Viluppuram",
-      "localName": "விழுப்புரம்"
+      "localName": "விழுப்புரம்",
+      "lgdCode": 596,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     },
     {
       "id": "virudhunagar",
       "name": "Virudhunagar",
-      "localName": "விருதுநகர்"
+      "localName": "விருதுநகர்",
+      "lgdCode": 597,
+      "localNameLanguage": "ta-IN",
+      "localNameStatus": "existing"
     }
-  ]
+  ],
+  "catalogDate": "2026-12-08",
+  "catalogComplete": true,
+  "recordCount": 38
 }
